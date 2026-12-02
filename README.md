@@ -88,7 +88,7 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
 <!-- REPOS-START -->
 - [auto-gitee.gitlab-mirror](https://github.com/ChinaGodMan/auto-gitee.gitlab-mirror) - ⭐ 2 - Automatically Mirror GitHub ↠ Gitee & GitLab /自动镜像Github仓库到Gitee和GitLab
 - [ChinaGodMan](https://github.com/ChinaGodMan/ChinaGodMan) - ⭐ 1 - No Description
-- [delete-workflow-runs](https://github.com/ChinaGodMan/delete-workflow-runs) - ⭐ 0 - A script and workflow for automating the cleanup of GitHub Actions workflow run records, supporting batch deletion across multiple repositories.|用于自动清理GitHub Actions工作流运行记录的脚本，支持多个存储库的批量删除。      
+- [delete-workflow-runs](https://github.com/ChinaGodMan/delete-workflow-runs) - ⭐ 1 - A script and workflow for automating the cleanup of GitHub Actions workflow run records, supporting batch deletion across multiple repositories.|用于自动清理GitHub Actions工作流运行记录的脚本，支持多个存储库的批量删除。      
 - [fonts](https://github.com/ChinaGodMan/fonts) - ⭐ 0 - No Description
 - [git-pwsh](https://github.com/ChinaGodMan/git-pwsh) - ⭐ 0 - :octocat:备份自己在VScode常用的操作git的PowerShell脚本
 - [github-stats](https://github.com/ChinaGodMan/github-stats) - ⭐ 0 - No Description
@@ -97,7 +97,7 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
 - [music](https://github.com/ChinaGodMan/music) - ⭐ 0 - 备份手机上的音乐列表！😎
 - [shellhere-powershell](https://github.com/ChinaGodMan/shellhere-powershell) - ⭐ 0 - VSCode修改插件
 - [tampermonkey-scripts](https://github.com/ChinaGodMan/tampermonkey-scripts) - ⭐ 0 - No Description
-- [UserScripts](https://github.com/ChinaGodMan/UserScripts) - ⭐ 2167 - 🐒一些修改自网络的油猴脚本 Some Tampermonkey scripts modified from the internet
+- [UserScripts](https://github.com/ChinaGodMan/UserScripts) - ⭐ 2170 - 🐒一些修改自网络的油猴脚本 Some Tampermonkey scripts modified from the internet
 - [UserScripts-Epineph](https://github.com/ChinaGodMan/UserScripts-Epineph) - ⭐ 0 - No Description
 - [UserScriptsHistory](https://github.com/ChinaGodMan/UserScriptsHistory) - ⭐ 10 - :trollface: 用于存放各种资源文件，各种乱七八糟的东西
 - [wallpaper](https://github.com/ChinaGodMan/wallpaper) - ⭐ 0 - 收藏夹
