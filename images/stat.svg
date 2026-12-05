@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-04T04:56:54.572746</dc:date>
+    <dc:date>2026-12-05T12:53:53.768423</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -36,7 +36,7 @@ L 602.847321 27.358125
 L 602.847321 44.158125 
 L 71.41875 44.158125 
 z
-" clip-path="url(#pbb3e9640f5)" style="fill: #4be611; stroke: #4be611; stroke-linejoin: miter"/>
+" clip-path="url(#p91564250fc)" style="fill: #91c89d; stroke: #91c89d; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 71.41875 48.358125 
@@ -44,7 +44,7 @@ L 315.270886 48.358125
 L 315.270886 65.158125 
 L 71.41875 65.158125 
 z
-" clip-path="url(#pbb3e9640f5)" style="fill: #2e2806; stroke: #2e2806; stroke-linejoin: miter"/>
+" clip-path="url(#p91564250fc)" style="fill: #b88ffd; stroke: #b88ffd; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 71.41875 69.358125 
@@ -52,7 +52,7 @@ L 305.099372 69.358125
 L 305.099372 86.158125 
 L 71.41875 86.158125 
 z
-" clip-path="url(#pbb3e9640f5)" style="fill: #3572a5; stroke: #3572a5; stroke-linejoin: miter"/>
+" clip-path="url(#p91564250fc)" style="fill: #3572a5; stroke: #3572a5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 71.41875 90.358125 
@@ -60,7 +60,7 @@ L 239.975264 90.358125
 L 239.975264 107.158125 
 L 71.41875 107.158125 
 z
-" clip-path="url(#pbb3e9640f5)" style="fill: #f1e05a; stroke: #f1e05a; stroke-linejoin: miter"/>
+" clip-path="url(#p91564250fc)" style="fill: #f1e05a; stroke: #f1e05a; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 71.41875 111.358125 
@@ -68,19 +68,19 @@ L 145.393396 111.358125
 L 145.393396 128.158125 
 L 71.41875 128.158125 
 z
-" clip-path="url(#pbb3e9640f5)" style="fill: #c866bc; stroke: #c866bc; stroke-linejoin: miter"/>
+" clip-path="url(#p91564250fc)" style="fill: #52bb17; stroke: #52bb17; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m45584fb206" d="M 0 0 
+       <path id="m55eb85fc41" d="M 0 0 
 L -3.5 0 
 " style="stroke: #000000; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m45584fb206" x="71.41875" y="35.758125" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m55eb85fc41" x="71.41875" y="35.758125" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
@@ -264,7 +264,7 @@ z
     <g id="ytick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m45584fb206" x="71.41875" y="56.758125" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m55eb85fc41" x="71.41875" y="56.758125" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
@@ -319,7 +319,7 @@ z
     <g id="ytick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m45584fb206" x="71.41875" y="77.758125" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m55eb85fc41" x="71.41875" y="77.758125" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
@@ -417,7 +417,7 @@ z
     <g id="ytick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m45584fb206" x="71.41875" y="98.758125" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m55eb85fc41" x="71.41875" y="98.758125" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
@@ -555,7 +555,7 @@ z
     <g id="ytick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m45584fb206" x="71.41875" y="119.758125" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m55eb85fc41" x="71.41875" y="119.758125" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
@@ -913,7 +913,7 @@ z
     </g>
    </g>
    <g id="text_11">
-    <!-- From 26 November, 2026 to 03 December, 2026: 3 hrs 18 mins -->
+    <!-- From 27 November, 2026 to 04 December, 2026: 3 hrs 18 mins -->
     <g style="fill: #586069" transform="translate(159.295312 16.318125) scale(0.12 -0.12)">
      <defs>
       <path id="DejaVuSans-46" d="M 628 4666 
@@ -927,6 +927,16 @@ L 1259 2228
 L 1259 0 
 L 628 0 
 L 628 4666 
+z
+" transform="scale(0.015625)"/>
+      <path id="DejaVuSans-37" d="M 525 4666 
+L 3525 4666 
+L 3525 4397 
+L 1831 0 
+L 1172 0 
+L 2766 4134 
+L 525 4134 
+L 525 4666 
 z
 " transform="scale(0.015625)"/>
       <path id="DejaVuSans-4e" d="M 628 4666 
@@ -1023,6 +1033,25 @@ Q 422 3509 836 4129
 Q 1250 4750 2034 4750 
 z
 " transform="scale(0.015625)"/>
+      <path id="DejaVuSans-34" d="M 2419 4116 
+L 825 1625 
+L 2419 1625 
+L 2419 4116 
+z
+M 2253 4666 
+L 3047 4666 
+L 3047 1625 
+L 3713 1625 
+L 3713 1100 
+L 3047 1100 
+L 3047 0 
+L 2419 0 
+L 2419 1100 
+L 313 1100 
+L 313 1709 
+L 2253 4666 
+z
+" transform="scale(0.015625)"/>
       <path id="DejaVuSans-44" d="M 1259 4147 
 L 1259 519 
 L 2022 519 
@@ -1101,7 +1130,7 @@ z
      <use xlink:href="#DejaVuSans-6d" x="150.314453"/>
      <use xlink:href="#DejaVuSans-20" x="247.726562"/>
      <use xlink:href="#DejaVuSans-32" x="279.513672"/>
-     <use xlink:href="#DejaVuSans-36" x="343.136719"/>
+     <use xlink:href="#DejaVuSans-37" x="343.136719"/>
      <use xlink:href="#DejaVuSans-20" x="406.759766"/>
      <use xlink:href="#DejaVuSans-4e" x="438.546875"/>
      <use xlink:href="#DejaVuSans-6f" x="513.351562"/>
@@ -1122,7 +1151,7 @@ z
      <use xlink:href="#DejaVuSans-6f" x="1347.824219"/>
      <use xlink:href="#DejaVuSans-20" x="1409.005859"/>
      <use xlink:href="#DejaVuSans-30" x="1440.792969"/>
-     <use xlink:href="#DejaVuSans-33" x="1504.416016"/>
+     <use xlink:href="#DejaVuSans-34" x="1504.416016"/>
      <use xlink:href="#DejaVuSans-20" x="1568.039062"/>
      <use xlink:href="#DejaVuSans-44" x="1599.826172"/>
      <use xlink:href="#DejaVuSans-65" x="1676.828125"/>
@@ -1158,7 +1187,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="pbb3e9640f5">
+  <clipPath id="p91564250fc">
    <rect x="71.41875" y="22.318125" width="558" height="110.88"/>
   </clipPath>
  </defs>
