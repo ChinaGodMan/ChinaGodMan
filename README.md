@@ -108,11 +108,11 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
  
 ### :zap: Recent commit
 <!-- START gadpp -->
+- ChinaGodMan/github-updater: [refs/heads/main@3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee](https://github.com/ChinaGodMan/github-updater/commit/3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee) - feat: 🎸 添加 GitHub Actions 工作流自动生成和发布变更日志
+- ChinaGodMan/UserScripts: [refs/heads/main@1f4ae828670a592e43a271ae42f4c10b84adbfcf](https://github.com/ChinaGodMan/UserScripts/commit/1f4ae828670a592e43a271ae42f4c10b84adbfcf) - ci(字符检测): 检查结尾无新行的文件
 - ChinaGodMan/UserScripts: [refs/heads/main@1f0728de3977114f7e68a42a9b5b2a1c76f8df23](https://github.com/ChinaGodMan/UserScripts/commit/1f0728de3977114f7e68a42a9b5b2a1c76f8df23) - chore(deps-dev): bump @eslint/json from 2.1.1 to 2.1.2 (#383)
 - ChinaGodMan/UserScripts: [refs/heads/main@d1dffdd258ea7c1be44282e958f5621639d19fc0](https://github.com/ChinaGodMan/UserScripts/commit/d1dffdd258ea7c1be44282e958f5621639d19fc0) - docs(toc): 手动修复下
 - ChinaGodMan/UserScripts: [refs/heads/main@a4f63ac198594bb7af2719f79f02733a579aaa97](https://github.com/ChinaGodMan/UserScripts/commit/a4f63ac198594bb7af2719f79f02733a579aaa97) - Merge pull request #303
-- ChinaGodMan/git-pwsh: [refs/heads/main@f54863bdb9d553575a890a85cc08497fc250b0bd](https://github.com/ChinaGodMan/git-pwsh/commit/f54863bdb9d553575a890a85cc08497fc250b0bd) - docs:  :octocat: 更新文件
-- ChinaGodMan/gitlens-zh-CN: [refs/heads/main@248241d27e5ee76ed43927f22fb5e5fcc0b81ca7](https://github.com/ChinaGodMan/gitlens-zh-CN/commit/248241d27e5ee76ed43927f22fb5e5fcc0b81ca7) - ci(release): 对资产标签进行发布
 <!-- END gadpp -->
 
 ---
