@@ -378,18 +378,18 @@ Batchfile                1 repo              █░░░░░░░░░░�
       <a href="https://github.com/systemoutprintlnhelloworld">Hong Qi</a>
     </td>
     <td align="center">
+      <a href="https://github.com/camelct">
+        <img src="https://avatars2.githubusercontent.com/u/14231705" width="100px;" alt="camelct"/>
+      </a>
+      <br />
+      <a href="https://github.com/camelct">Mr.chen</a>
+    </td>
+    <td align="center">
       <a href="https://github.com/Ieooo">
         <img src="https://avatars2.githubusercontent.com/u/47620466" width="100px;" alt="Ieooo"/>
       </a>
       <br />
       <a href="https://github.com/Ieooo">leo</a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/sageneox">
-        <img src="https://avatars2.githubusercontent.com/u/245347686" width="100px;" alt="sageneox"/>
-      </a>
-      <br />
-      <a href="https://github.com/sageneox">neo</a>
     </td>
   </tr>
 </table>
