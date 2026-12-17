@@ -108,11 +108,11 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
  
 ### :zap: Recent commit
 <!-- START gadpp -->
+- ChinaGodMan/github-updater: [refs/heads/main@3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee](https://github.com/ChinaGodMan/github-updater/commit/3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee) - feat: 🎸 添加 GitHub Actions 工作流自动生成和发布变更日志
 - ChinaGodMan/UserScripts: [refs/heads/main@537f982863bedf2d54e7803400bdb44eb3db2aae](https://github.com/ChinaGodMan/UserScripts/commit/537f982863bedf2d54e7803400bdb44eb3db2aae) - docs(sync): 🤖 同步 [`README_[lang].md`]
 - ChinaGodMan/git-pwsh: [refs/heads/main@f54863bdb9d553575a890a85cc08497fc250b0bd](https://github.com/ChinaGodMan/git-pwsh/commit/f54863bdb9d553575a890a85cc08497fc250b0bd) - docs:  :octocat: 更新文件
 - ChinaGodMan/UserScripts: [refs/heads/main@3b927cbdcca1009dbb018e399b762e78edfec2bf](https://github.com/ChinaGodMan/UserScripts/commit/3b927cbdcca1009dbb018e399b762e78edfec2bf) - docs(todo): 脚本待做事项
 - ChinaGodMan/gitlens-zh-CN: [refs/heads/main@248241d27e5ee76ed43927f22fb5e5fcc0b81ca7](https://github.com/ChinaGodMan/gitlens-zh-CN/commit/248241d27e5ee76ed43927f22fb5e5fcc0b81ca7) - ci(release): 对资产标签进行发布
-- ChinaGodMan/UserScripts: [refs/heads/main@97582f73a3cfd9b5533641749bbc4e8bc3b98677](https://github.com/ChinaGodMan/UserScripts/commit/97582f73a3cfd9b5533641749bbc4e8bc3b98677) - docs(sync): 🤖 同步 [`[lang]/README.md`]
 <!-- END gadpp -->
 
 ---
