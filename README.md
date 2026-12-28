@@ -120,16 +120,16 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#661](https://github.com/InlitX/GymMane/issues/661) in [InlitX/GymMane](https://github.com/InlitX/GymMane)
-2. ❗ Opened issue [#661](https://github.com/InlitX/GymMane/issues/661) in [InlitX/GymMane](https://github.com/InlitX/GymMane)
-3. 🗣 Commented on [#390](https://github.com/ChinaGodMan/UserScripts/issues/390#issuecomment-7900321497) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-4. 🔒 Closed issue [#301](https://github.com/ChinaGodMan/UserScripts/issues/301) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-5. 🔒 Closed issue [#304](https://github.com/ChinaGodMan/UserScripts/issues/304) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-6. 🔒 Closed issue [#365](https://github.com/ChinaGodMan/UserScripts/issues/365) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-7. 🗣 Commented on [#391](https://github.com/ChinaGodMan/UserScripts/pull/391#issuecomment-7899635318) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-8. 🗣 Commented on [#388](https://github.com/ChinaGodMan/UserScripts/issues/388#issuecomment-7815645653) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-9. ❌ Closed PR [#385](https://github.com/ChinaGodMan/UserScripts/pull/385) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
-10. 🗣 Commented on [#383](https://github.com/ChinaGodMan/UserScripts/pull/383#issuecomment-7518833249) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+1. 🔒 Closed issue [#388](https://github.com/ChinaGodMan/UserScripts/issues/388) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+2. 🔒 Closed issue [#381](https://github.com/ChinaGodMan/UserScripts/issues/381) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+3. 🎉 Merged PR [#394](https://github.com/ChinaGodMan/UserScripts/pull/394) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+4. 🗣 Commented on [#381](https://github.com/ChinaGodMan/UserScripts/issues/381#issuecomment-8143714211) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+5. 🗣 Commented on [#388](https://github.com/ChinaGodMan/UserScripts/issues/388#issuecomment-8143673398) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+6. 💪 Opened PR [#394](https://github.com/ChinaGodMan/UserScripts/pull/394) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+7. ℹ️ Labeled issue [#661](https://github.com/InlitX/GymMane/issues/661) in [InlitX/GymMane](https://github.com/InlitX/GymMane)
+8. ❗ Opened issue [#661](https://github.com/InlitX/GymMane/issues/661) in [InlitX/GymMane](https://github.com/InlitX/GymMane)
+9. 🗣 Commented on [#390](https://github.com/ChinaGodMan/UserScripts/issues/390#issuecomment-7900321497) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
+10. 🔒 Closed issue [#301](https://github.com/ChinaGodMan/UserScripts/issues/301) in [ChinaGodMan/UserScripts](https://github.com/ChinaGodMan/UserScripts)
 <!--END_SECTION:activity-->
 
 ---
