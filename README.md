@@ -108,11 +108,11 @@ Hi there<!--小手来源https://github.com/mayhemantt/mayhemantt/blob/master/REA
  
 ### :zap: Recent commit
 <!-- START gadpp -->
+- ChinaGodMan/git-pwsh: [refs/heads/main@f54863bdb9d553575a890a85cc08497fc250b0bd](https://github.com/ChinaGodMan/git-pwsh/commit/f54863bdb9d553575a890a85cc08497fc250b0bd) - docs:  :octocat: 更新文件
+- ChinaGodMan/UserScripts: [refs/heads/main@aaf46eee7699b2fca2aec92dd4d57eb852df08fe](https://github.com/ChinaGodMan/UserScripts/commit/aaf46eee7699b2fca2aec92dd4d57eb852df08fe) - docs(sync): 🤖 同步 [`README_[lang].md`]
 - ChinaGodMan/UserScripts: [refs/heads/main@d06fd6dd2f5517063e3fac19d854e4c50f4cedb9](https://github.com/ChinaGodMan/UserScripts/commit/d06fd6dd2f5517063e3fac19d854e4c50f4cedb9) - Merge pull request #394 from ChinaGodMan/feat/twitter-media-downloader
 - ChinaGodMan/gitlens-zh-CN: [refs/heads/main@248241d27e5ee76ed43927f22fb5e5fcc0b81ca7](https://github.com/ChinaGodMan/gitlens-zh-CN/commit/248241d27e5ee76ed43927f22fb5e5fcc0b81ca7) - ci(release): 对资产标签进行发布
 - ChinaGodMan/UserScripts: [refs/heads/main@471869f8783ad82ce1b5feb9f7667e7c101549ca](https://github.com/ChinaGodMan/UserScripts/commit/471869f8783ad82ce1b5feb9f7667e7c101549ca) - chore(移动): 将不用的脚本放入 `[assets]`
-- ChinaGodMan/UserScripts: [refs/heads/main@ceca30d3d900cfdfd2df16eb23c591ba75158e90](https://github.com/ChinaGodMan/UserScripts/commit/ceca30d3d900cfdfd2df16eb23c591ba75158e90) - chore(deps-dev): bump @eslint/markdown from 9.0.0 to 9.1.0 (#393)
-- ChinaGodMan/github-updater: [refs/heads/main@3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee](https://github.com/ChinaGodMan/github-updater/commit/3ee9452e2dac8f4eeca5e676d3a0db1a186ce6ee) - feat: 🎸 添加 GitHub Actions 工作流自动生成和发布变更日志
 <!-- END gadpp -->
 
 ---
